@@ -30,7 +30,7 @@ private:
     // A<->B swapped on LEFT to correct physical rotation direction.
     EncoderState enc_[kCount] = {
         {21, 22, 23},  // LEFT:  pins swapped vs schematic to get CW→+1
-        {16, 15, 14},  // RIGHT
+        {16, 15, 13},  // RIGHT: SW=13=butR (pin14=SPI0_SCK alternate)
     };
 };
 

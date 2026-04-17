@@ -22,7 +22,7 @@ inline void spi0_init() {
     SIM_SCGC6 |= SIM_SCGC6_SPI0;
 
     CORE_PIN11_CONFIG = PORT_PCR_DSE | PORT_PCR_MUX(2);  // MOSI
-    CORE_PIN13_CONFIG = PORT_PCR_DSE | PORT_PCR_MUX(2);  // SCK
+    CORE_PIN14_CONFIG = PORT_PCR_DSE | PORT_PCR_MUX(2);  // SCK (PTD1, SPI0_SCK alternate — pin13=butR)
 
     const uint32_t ctar0 = kSpiClock | SPI_CTAR_FMSZ(7);   // 8-bit
     const uint32_t ctar1 = kSpiClock | SPI_CTAR_FMSZ(15);  // 16-bit
