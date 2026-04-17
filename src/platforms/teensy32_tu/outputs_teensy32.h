@@ -24,7 +24,8 @@ public:
 
 private:
     // CLK1–CLK6 pin assignments (T_U REV1+)
-    static constexpr uint8_t kPins[6] = {5, 6, 7, A14, 8, 2};
+    // CLK4 = A14 = pin 26 on Teensy 3.2 (internal DAC0)
+    static constexpr uint8_t kPins[6] = {5, 6, 7, 26, 8, 2};
 
     bool     last_digital_[6] = {};
     uint16_t last_dac_         = 0;

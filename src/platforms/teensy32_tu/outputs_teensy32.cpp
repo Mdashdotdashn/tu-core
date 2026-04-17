@@ -15,7 +15,7 @@ void OutputsImpl::init() {
 
     // CLK4/A14: enable Teensy internal 12-bit DAC
     analogWriteResolution(12);
-    analogWrite(A14, 0);
+    analogWrite(26, 0);  // pin 26 = A14 (DAC0)
 }
 
 void OutputsImpl::write(uint8_t ch, bool state) {
@@ -31,7 +31,7 @@ void OutputsImpl::write(uint8_t ch, bool state) {
 
 void OutputsImpl::write_dac(uint16_t value) {
     last_dac_ = value;
-    analogWrite(A14, value);
+    analogWrite(26, value);  // pin 26 = A14 (DAC0)
 }
 
 } // namespace tu::platform::teensy32
