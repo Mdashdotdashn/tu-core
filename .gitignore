@@ -1,0 +1,16 @@
+# tu-core — Temps Utile Hardware Abstraction Framework
+.pio/
+.pioenvs/
+build/
+*.o
+*.a
+*.elf
+*.hex
+*.bin
+*.map
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
